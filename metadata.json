@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Virtual AI Tutor",
+  "description": "An intelligent, fully responsive personal AI teacher that explains concepts, answers academic questions, automatically generates quizzes, structures study plans, generates step-by-step notes, and solves academic doubts.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
