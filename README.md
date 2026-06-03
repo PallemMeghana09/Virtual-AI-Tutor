@@ -1,4 +1,4 @@
-# Remix: Virtual AI Tutor
+#  Virtual AI Tutor
 
 An intelligent, fully responsive, and gamified personal AI teacher designed to explain academic concepts, answer student questions, automatically structure study plans, generate step-by-step textbook notes with mind maps, evaluate custom quizzes, and solve complex doubts via text or image uploads.
 
